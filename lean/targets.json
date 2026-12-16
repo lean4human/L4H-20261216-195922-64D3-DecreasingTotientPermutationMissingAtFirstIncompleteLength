@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-195922-64D3-DecreasingTotientPermutationMissingAtFirstIncompleteLength",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "21852760e875c5a20b6f8a5cf3b828a0bda9ab50b3148611ae5a1efc5326863c",
+      "source": {
+        "revision": "55d16f401efc57858038eb77095f9508850e7afd",
+        "path": "README.md",
+        "sha256": "2c40a90aeebc88ec97a0ea40a7a12324b1dacb05c386f95159727e704fbc84a1",
+        "authors": [
+          "Paul Erdős",
+          "Ronald L. Graham"
+        ],
+        "locator": "Section 9, printed p. 82 (PDF p. 78), the paragraph on orderings of consecutive totients immediately before the definition of the totient counting function. The question asking whether the first missing permutation is strictly decreasing.",
+        "prior_credit": "Erdős and Graham asked whether the first missing permutation is decreasing. Chojecki gave an exact counterexample to the first-length interpretation in Proposition 1.2 and Appendix A."
+      },
+      "reading": {
+        "en": {
+          "statement": "For each positive integer cutoff $n$, take the smallest positive integer $k$ for which some strict permutation of length $k$ fails to occur below $n$. Must the strictly decreasing pattern of length $k$ be missing below $n$?",
+          "title": "Strict decrease at the first incomplete totient permutation length (Erdős Problem 415)",
+          "value": "This tests exact membership among the missing patterns at the first incomplete length and allows multiple patterns to be absent there."
+        },
+        "zh": {
+          "statement": "对每个正整数截点 $n$，取存在某个严格排列未在截点 $n$ 以下出现的最小正长度 $k$。长度为 $k$ 的严格递减排列是否必定也未在该截点以下出现？",
+          "title": "欧拉函数值的严格递减排列是否在首个不完备长度缺失（埃尔德什第 415 题）",
+          "value": "该命题检验严格递减是否属于首个不完备长度上的缺失排列，并允许这个长度上缺失多个排列。"
+        }
+      }
+    }
+  }
 }
